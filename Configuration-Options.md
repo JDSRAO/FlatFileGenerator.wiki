@@ -1,3 +1,63 @@
-### Configuration Options
-The below options are availabe to configure and generate a flat file
-- fileName : Name of the flat file which will be appeneded with time stamp to make it unique everytime it is run. Files
+# Configuration Options
+The below options are available to configure and generate a flat file:
+- FileName : Name of the flat file which will be appeneded with time stamp to make it unique everytime it is run. Files will be generated in a directory named "files". Generated filename will be similar to ```202001131015059362_test.csv  ```
+- Separator : The separator to be used while generating the file.
+- Rows : The number of rows the flat file must contain.
+- Columns : This is an array of columns with specified types and respective column configurations.
+
+
+## Typical configuration file
+
+```json
+
+{
+  "fileName": "test.csv",
+  "seperator": ",",
+  "rows": 1000,
+  "columns": [
+    {
+      "name": "Created On",
+      "type": "date",
+      "config": {
+        "format": "dd-MM-yyyy"
+      }
+    },
+    {
+      "name": "Today date",
+      "type": "default",
+      "config": {
+        "defaultValue": "kjds"
+      }
+    },
+    {
+      "name": "First Name",
+      "type": "string",
+      "config": {
+        "prefix": "KJDS"
+      }
+    },
+    {
+      "name": "Last Name",
+      "type": "string"
+    },
+    {
+      "name": "SortCode",
+      "type": "int"
+    },
+    {
+      "name": "Email",
+      "type": "email"
+    },
+    {
+      "name": "Amount",
+      "type": "float"
+    },
+    {
+      "name": "IsValid",
+      "type": "bool"
+    }
+  ]
+}
+
+
+```
