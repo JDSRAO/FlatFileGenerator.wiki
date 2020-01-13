@@ -19,3 +19,7 @@ A typical column format will contain the below options
 - Prefix - Prefix to be added to the generated string. This is optional.
 - Suffix - Suffix to be added to the generated string. This is optional.
 - LowerCase - Should the generated string be in lower case. This is optional and default value will be true.
+
+## Int Type Column Configuration Options
+- Min - Minimum value from which the random integer must be generated. By default this is set to 1
+- Max - Maximum value below which the random integer must be generated. By default this is set to 1000
