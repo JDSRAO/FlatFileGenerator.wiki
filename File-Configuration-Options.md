@@ -1,6 +1,6 @@
-# Configuration Options
+# File Configuration Options
 The below options are available to configure and generate a flat file:
-- FileName : Name of the flat file which will be appeneded with time stamp to make it unique everytime it is run. Files will be generated in a directory named "files". Generated filename will be similar to ```202001131015059362_test.csv  ```
+- FileName : Name of the flat file which will be appended with time stamp to make it unique every time it is run. Files will be generated in a directory named "files". Generated filename will be similar to ```202001131015059362_test.csv  ```
 - Separator : The separator to be used while generating the file.
 - Rows : The number of rows the flat file must contain.
 - Columns : This is an array of columns with specified types and respective column configurations.
