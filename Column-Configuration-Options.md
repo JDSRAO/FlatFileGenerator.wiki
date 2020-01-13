@@ -13,3 +13,9 @@ A typical column format will contain the below options
 - default
 - email
 - list
+
+## String Type Column Configuration Options
+- Length - Length of the random string to be generated, this is excluding the prefix and suffix. If not specified default value of 5 will be taken.
+- Prefix - Prefix to be added to the generated string. This is optional.
+- Suffix - Suffix to be added to the generated string. This is optional.
+- LowerCase - Should the generated string be in lower case. This is optional and default value will be true.
