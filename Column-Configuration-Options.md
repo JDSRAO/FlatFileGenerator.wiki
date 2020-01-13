@@ -30,7 +30,7 @@ A typical column format will contain the below options
 ## Bool Type Column Configuration Options
 - No configuration is required. Randomly a true or false value is generated.
 
-## Bool Type Column Configuration Options
+## Default Type Column Configuration Options
 - DefaultValue - Default value to be populated for all the rows. This is a mandatory field.
 
 ## Email Type Column Configuration Options
