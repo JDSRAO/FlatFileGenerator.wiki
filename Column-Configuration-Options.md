@@ -23,3 +23,6 @@ A typical column format will contain the below options
 ## Int Type Column Configuration Options
 - Min - Minimum value from which the random integer must be generated. By default this is set to 1
 - Max - Maximum value below which the random integer must be generated. By default this is set to 1000
+
+## Date Type Column Configuration Options
+- Format - Format of the date to be formed. By default this is set to yyyyMMddHHmmssffff
