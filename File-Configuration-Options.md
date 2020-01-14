@@ -2,6 +2,7 @@
 The below options are available to configure and generate a flat file:
 - FileName : Name of the flat file which will be appended with time stamp to make it unique every time it is run. Files will be generated in a directory named "files". Generated filename will be similar to ```202001131015059362_test.csv  ```
 - Separator : The separator to be used while generating the file.
+- ShowRowNumber : When set to true this will add a new column at the beginning of the CSV named "rowNumber" and shows the row number. By default this is false.
 - Rows : The number of rows the flat file must contain.
 - Columns : This is an array of columns with specified types and respective column configurations.
 
