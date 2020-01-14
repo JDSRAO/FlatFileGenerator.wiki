@@ -1,1 +1,0 @@
-(Go back to home)[https://github.com/JDSRAO/FlatFileGenerator/wiki]
