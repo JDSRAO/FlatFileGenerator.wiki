@@ -12,6 +12,7 @@ The below options are available to configure and generate a flat file:
 
 {
   "fileName": "test.csv",
+  "showRowNumber": true,
   "seperator": ",",
   "rows": 1000,
   "columns": [
@@ -58,6 +59,7 @@ The below options are available to configure and generate a flat file:
     }
   ]
 }
+
 
 
 ```
