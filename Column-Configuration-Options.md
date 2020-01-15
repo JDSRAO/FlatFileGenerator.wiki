@@ -5,7 +5,7 @@ A typical column format will contain the below options
 - Config : Column configuration
 
 ## Supported Column Types
-- string
+- [string](#String Type Column Configuration Options)
 - date
 - int
 - float
