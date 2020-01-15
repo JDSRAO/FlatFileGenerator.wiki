@@ -5,13 +5,13 @@ A typical column format will contain the below options
 - Config : Column configuration
 
 ## Supported Column Types
-- [string](#String Type Column Configuration Options)
-- date
+- string
 - int
-- float
+- date
 - bool
 - default
 - email
+- float
 - list
 
 ## String Type Column Configuration Options
