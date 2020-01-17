@@ -11,7 +11,7 @@ A typical column format will contain the below options
 - bool
 - default
 - email
-- float
+- decimal
 - list
 
 ## String Type Column Configuration Options
@@ -25,7 +25,7 @@ A typical column format will contain the below options
 - Max - Maximum value below which the random integer must be generated. By default this is set to 1000
 
 ## Date Type Column Configuration Options
-- Format - Format of the date to be formed. By default this is set to yyyyMMddHHmmssffff
+- Format - Format of the date to be formed. By default this is set to ```yyyyMMddHHmmssffff```
 
 ## Bool Type Column Configuration Options
 - No configuration is required. Randomly a true or false value is generated.
@@ -35,3 +35,8 @@ A typical column format will contain the below options
 
 ## Email Type Column Configuration Options
 - No configuration required. By default an email of the format ```{5}@{5}.{3} ``` is generated where the number in  ```{}``` represents the length of the string generated
+
+## Decimal Type Column Configuration Options
+- Min - Minimum value from which the random integer must be generated. By default this is set to 1.
+- Max - Maximum value below which the random integer must be generated. By default this is set to 1000.
+- decimalPart - Number of digits to be shown after the decimal. By default this is set to 2.
