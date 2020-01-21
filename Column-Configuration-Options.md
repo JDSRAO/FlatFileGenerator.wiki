@@ -12,7 +12,7 @@ A typical column format will contain the below options
 - default
 - email
 - decimal
-- list
+- list - Work in progress
 
 ## String Type Column Configuration Options
 - Length - Length of the random string to be generated, this is excluding the prefix and suffix. If not specified default value of 5 will be taken.
