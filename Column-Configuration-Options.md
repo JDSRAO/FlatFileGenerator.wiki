@@ -12,7 +12,7 @@ A typical column format will contain the below options
 - default
 - email
 - decimal
-- list - Work in progress
+- list
 
 ## String Type Column Configuration Options
 - Length - Length of the random string to be generated, this is excluding the prefix and suffix. If not specified default value of 5 will be taken.
@@ -40,3 +40,22 @@ A typical column format will contain the below options
 - Min - Minimum value from which the random integer must be generated. By default this is set to 1.
 - Max - Maximum value below which the random integer must be generated. By default this is set to 1000.
 - decimalPart - Number of digits to be shown after the decimal. By default this is set to 2.
+
+## List Type Column Configuration Options
+- Add the items from which the a single value has to be picked randomly to the ```config``` object. Where the first property must be a number starting from 1 and its value should be the value to be considered for the list. For the subsequent item increment the number and add its corresponding value. Please find below and example for reference
+
+Sample list type column config
+
+``` json
+{
+  "name": "CustomValues",
+  "type": "list",
+  "config": {
+    "1": "item1",
+    "2": "item2",
+    "3": "item3",
+    "4": "item4"
+  }
+}
+
+```
