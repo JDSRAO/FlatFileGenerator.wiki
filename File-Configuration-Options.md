@@ -18,6 +18,10 @@ The below options are available to configure and generate a flat file:
   "rows": 1000,
   "columns": [
     {
+      "name": "Row id",
+      "type": "guid"
+    },
+    {
       "name": "Created On",
       "type": "date",
       "config": {
@@ -40,7 +44,10 @@ The below options are available to configure and generate a flat file:
     },
     {
       "name": "Last Name",
-      "type": "string"
+      "type": "string",
+      "config": {
+        "length": "2|5"
+      }
     },
     {
       "name": "SortCode",
@@ -52,11 +59,26 @@ The below options are available to configure and generate a flat file:
     },
     {
       "name": "Amount",
-      "type": "float"
+      "type": "decimal",
+      "config": {
+        "decimalPart": 4
+      }
     },
     {
       "name": "IsValid",
       "type": "bool"
+    },
+    {
+      "name": "CustomValues",
+      "type": "list",
+      "config": {
+        "items": [
+          "kjds",
+          1,
+          "bool",
+          "any"
+        ]
+      }
     }
   ]
 }
