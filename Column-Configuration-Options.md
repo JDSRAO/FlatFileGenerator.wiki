@@ -15,7 +15,10 @@ A typical column format will contain the below options
 - list
 
 ## String Type Column Configuration Options
-- length - Length of the random string to be generated, this is excluding the prefix and suffix. If not specified default value of 5 will be taken.
+- length - Length of the random string to be generated, this is excluding the prefix and suffix. If not specified default value of 5 will be taken. We can generate multiple words seperated by one space by including "|" symbol and entering the word length. For example, if we want to generate two word string where first word is for four character length and the second word is of five character length then the length config is specified as below
+```json
+{ "length " : "4|5" }
+```
 - prefix - Prefix to be added to the generated string. This is optional.
 - suffix - Suffix to be added to the generated string. This is optional.
 - lowerCase - Should the generated string be in lower case. This is optional and default value will be true.
