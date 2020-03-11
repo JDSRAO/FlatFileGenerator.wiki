@@ -67,4 +67,4 @@ Sample list type column config
 ```
 
 ## Guid Type
-- Generated a guid string 
+- Generates a guid string 
