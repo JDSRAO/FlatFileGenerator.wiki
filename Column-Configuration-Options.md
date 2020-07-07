@@ -21,7 +21,23 @@ A typical column format will contain the below options
 ```
 - prefix - Prefix to be added to the generated string. This is optional.
 - suffix - Suffix to be added to the generated string. This is optional.
-- lowerCase - Should the generated string be in lower case. This is optional and default value will be true.
+- case - Determines the case of the generated string. Below defined are the supported cases and their definitions. By default, this is set to sentence case
+   - upper - Converts the string to upper case.
+      - Expected Output String - `LOREM` 
+   - lower - Converts the string to lower case.
+      - Expected Output String - `lorem`
+   - title - Converts the string to title case case.
+      - Expected Output String - `Lorem` or for multi word strings `Lorem Ipsum`
+   - sentence - Converts the string to upper case.
+      - Expected Output String - `Lorem` or for multi word strings `Lorem ipsum`
+   - camel - Converts the string to upper case.
+      - Expected Output String - `Lorem` or for multi word strings `camelCase`
+   - pascal - Converts the string to upper case.
+      - Expected Output String - `Pascal` or for multi word strings `PascalCase`
+   - snake - Converts the string to upper case.
+      - Expected Output String - `snake` or for multi word strings `snake_case`
+   - kebab - Converts the string to upper case.
+      - Expected Output String - `kebab` or for multi word strings `kebab-case`
 
 ## Int Type Column Configuration Options
 - min - Minimum value from which the random integer must be generated. By default this is set to 1
