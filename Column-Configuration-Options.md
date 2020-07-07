@@ -4,7 +4,7 @@ A typical column format will contain the below options
 - Config : Column configuration
 
 ## Supported Column Types
-- string
+- [string](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#string-type-column-configuration-options)
 - int
 - date
 - bool
