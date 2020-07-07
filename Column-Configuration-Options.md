@@ -5,14 +5,14 @@ A typical column format will contain the below options
 
 ## Supported Column Types
 - [string](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#string-type-column-configuration-options)
-- int
-- date
-- bool
-- default
-- email
-- decimal
-- list
-- guid
+- [int](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#int-type-column-configuration-options)
+- [date](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#date-type-column-configuration-options)
+- [bool](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#bool-type-column-configuration-options)
+- [default](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#default-type-column-configuration-options)
+- [email](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#email-type-column-configuration-options)
+- [decimal](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#decimal-type-column-configuration-options)
+- [list](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#list-type-column-configuration-options)
+- [guid](https://github.com/JDSRAO/FlatFileGenerator/wiki/Column-Configuration-Options#guid-type)
 
 ## String Type Column Configuration Options
 - length - Length of the random string to be generated, this is excluding the prefix and suffix. If not specified default value of 5 will be taken. We can generate multiple words seperated by one space by including "|" symbol and entering the word length. For example, if we want to generate two word string where first word is for four character length and the second word is of five character length then the length config is specified as below
