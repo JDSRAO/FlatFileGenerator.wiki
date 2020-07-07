@@ -1,4 +1,3 @@
-# Column Configuration Options
 A typical column format will contain the below options
 - Name : Column name
 - Type : Column type. This is a mandatory option.
