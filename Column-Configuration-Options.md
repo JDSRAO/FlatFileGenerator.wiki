@@ -31,7 +31,7 @@ A typical column format will contain the below options
    - sentence - Converts the string to upper case.
       - Expected Output String - `Lorem` or for multi word strings `Lorem ipsum`
    - camel - Converts the string to upper case.
-      - Expected Output String - `Lorem` or for multi word strings `camelCase`
+      - Expected Output String - `camel` or for multi word strings `camelCase`
    - pascal - Converts the string to upper case.
       - Expected Output String - `Pascal` or for multi word strings `PascalCase`
    - snake - Converts the string to upper case.
