@@ -26,6 +26,10 @@ A typical column format will contain the below options
 ## Int Type Column Configuration Options
 - min - Minimum value from which the random integer must be generated. By default this is set to 1
 - max - Maximum value below which the random integer must be generated. By default this is set to 1000
+- prefix - Prefix to be added to the generated integer. This is optional.
+- suffix - Suffix to be added to the generated integer. This is optional.
+- increment - A boolean value indicating true/false. When this is set to true all the rows in the generated file will have integers sequentially incremented starting from the value set in min. The increment or the step value is defined by another property "interval" stated below.
+- interval - The incremental value to be used in case when increment property is set to true. By default, this is set to 1 hence this is a non mandatory field.
 
 ## Date Type Column Configuration Options
 - format - Format of the date to be formed. By default this is set to ```yyyyMMddHHmmssffff```
