@@ -49,6 +49,8 @@ A typical column format will contain the below options
 
 ## Date Type Column Configuration Options
 - format - Format of the date to be formed. By default this is set to ```yyyyMMddHHmmssffff```
+- minYear -  Minimum value of year from which the random date must be generated. By default this is set to 1.
+- maxYear - Maximum value of year from which the random date must be generated. By default this is set to current year.
 
 ## Bool Type Column Configuration Options
 - No configuration is required. Randomly a true or false value is generated.
