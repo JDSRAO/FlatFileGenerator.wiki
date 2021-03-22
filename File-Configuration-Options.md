@@ -14,7 +14,7 @@ The below options are available to configure and generate a flat file:
   "fileName": "test.csv",
   "showRowNumber": true,
   "seperator": ",",
-  "rows": 1000,
+  "rows": 1,
   "columns": [
     {
       "name": "Row id",
@@ -24,7 +24,8 @@ The below options are available to configure and generate a flat file:
       "name": "Created On",
       "type": "date",
       "config": {
-        "format": "dd-MM-yyyy"
+        "format": "dd-MM-yyyy",
+        "minYear": 2000
       }
     },
     {
@@ -38,19 +39,35 @@ The below options are available to configure and generate a flat file:
       "name": "First Name",
       "type": "string",
       "config": {
-        "prefix": "KJDS"
+        "prefix": "KJDS",
+        "case": "title"
       }
     },
     {
       "name": "Last Name",
       "type": "string",
       "config": {
-        "length": "2|5"
+        "length": "2|5",
+        "case": "sentence"
       }
     },
     {
       "name": "SortCode",
-      "type": "int"
+      "type": "int",
+      "config": {
+        "prefix": "TEST-",
+        "suffix": "SERIES"
+      }
+    },
+    {
+      "name": "Account Number",
+      "type": "int",
+      "config": {
+        "prefix": "SAS-",
+        "increment": true,
+        "min": 1000,
+        "interval": 10
+      }
     },
     {
       "name": "Email",
@@ -71,16 +88,12 @@ The below options are available to configure and generate a flat file:
       "name": "CustomValues",
       "type": "list",
       "config": {
-        "items": [
-          "kjds",
-          1,
-          "bool",
-          "any"
-        ]
+        "items": [ "kjds", 1, "bool", "any" ]
       }
     }
   ]
 }
+
 
 
 
